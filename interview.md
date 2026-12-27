@@ -22,10 +22,6 @@ beli yang disajikan dalam bentuk website.
 - Seorang yang suka memodifikasi motornya
 - Seorang yang ingin belanja dengan mudah
 
-Inspirasi Design :
-  ![Contoh](https://github.com/boriqq/job-interview/blob/main/Screenshot%202023-11-01%20180824.png?raw=true)
-  
-
 ## 2. User Story
 
 Sebagai | Bisa melakukan | Sehingga | Prioritas
@@ -98,27 +94,3 @@ flowchart TD
 - Library : 
 - Framework : 
 - Database : PostgreSQL
-  
-## 6. Desain User Experience dan User Interface
-
-![Contoh](https://github.com/boriqq/boriqq/blob/main/Design%20SMX.png?raw=true)
-
-## 7. Demonstrasi Video
-
-https://youtu.be/Mlf8jgGdTBg?si=PTLgTPCCttNT3FZC
-
-## 8. Bagaimana mesin komputasi dan sistem operasi berperan dalam produk teknologi informasimu ?
-
-https://youtu.be/Mlf8jgGdTBg?si=PTLgTPCCttNT3FZC
-
-## 9. Bagaimana algoritma, struktur data, dan bahasa pemrograman berperan dalam produk teknologi informasimu ?
-
-https://youtu.be/Mlf8jgGdTBg?si=PTLgTPCCttNT3FZC
-
-## 10. Bagaimana metode pengembangan perangkat lunak / Software Development Life Cycle berperan dalam produk teknologi informasimu ?
-
-https://youtu.be/Mlf8jgGdTBg?si=PTLgTPCCttNT3FZC
-
-## 11. Bagaimana database / sistem basis data berperan dalam produk teknologi informasimu ?
-
-https://youtu.be/Mlf8jgGdTBg?si=PTLgTPCCttNT3FZC
